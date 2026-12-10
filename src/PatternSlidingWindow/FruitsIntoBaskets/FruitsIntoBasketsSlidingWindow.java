@@ -1,7 +1,7 @@
 package PatternSlidingWindow.FruitsIntoBaskets;
 
 import java.util.*;
-//The time complexity for this algo is n where we store characters and the count
+//The time complexity for this algo is n , where we store characters and the count
 //inside hashmap and when the size of the hash map > 2 (number of buckets) the while loop will execute
 //until the size is < 2 and maxFruits will be calculated alongside
 public class FruitsIntoBasketsSlidingWindow {
